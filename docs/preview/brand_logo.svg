@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" width="180" height="180" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="12" y1="12" x2="168" y2="168" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1017" />
+      <stop offset="55%" stop-color="#121722" />
+      <stop offset="100%" stop-color="#191F2E" />
+    </linearGradient>
+
+    <linearGradient id="rimGrad" x1="16" y1="16" x2="164" y2="164" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E04844" stop-opacity="0.9" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.75" />
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0.9" />
+    </linearGradient>
+
+    <radialGradient id="centerGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#E04844" stop-opacity="0.28" />
+      <stop offset="55%" stop-color="#38BDF8" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#0D1017" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="paperGrad" x1="42" y1="36" x2="128" y2="132" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FAF6EE" />
+      <stop offset="100%" stop-color="#EAE2D3" />
+    </linearGradient>
+
+    <linearGradient id="glassCard" x1="46" y1="48" x2="138" y2="138" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1B2334" stop-opacity="0.94" />
+      <stop offset="100%" stop-color="#0F141E" stop-opacity="0.96" />
+    </linearGradient>
+
+    <linearGradient id="playGrad" x1="74" y1="68" x2="118" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E04844" />
+      <stop offset="55%" stop-color="#F26B68" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+
+    <linearGradient id="accentCyan" x1="56" y1="66" x2="96" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#A78BFA" />
+    </linearGradient>
+
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#000000" flood-opacity="0.55" />
+    </filter>
+  </defs>
+
+  <!-- Squircle Base -->
+  <rect x="10" y="10" width="160" height="160" rx="38" fill="url(#bgGrad)" />
+  <circle cx="90" cy="90" r="64" fill="url(#centerGlow)" />
+
+  <!-- Subtle inner grid accent -->
+  <rect x="10.75" y="10.75" width="158.5" height="158.5" rx="37.25" stroke="url(#rimGrad)" stroke-width="1.8" />
+  <rect x="16" y="16" width="148" height="148" rx="32" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1" />
+
+  <!-- Back Layer: Torn Paper Collage Card (warm parchment) -->
+  <g transform="rotate(-8 90 90)" filter="url(#softShadow)">
+    <path d="M 44 42 L 122 42 L 128 53 L 123 64 L 129 76 L 124 89 L 130 101 L 124 114 L 128 128 L 44 128 C 40.7 128 38 125.3 38 122 L 38 48 C 38 44.7 40.7 42 44 42 Z" fill="url(#paperGrad)" />
+    <!-- Subtle vermilion paper corner mark -->
+    <rect x="46" y="50" width="22" height="5" rx="2.5" fill="#C82825" fill-opacity="0.85" />
+  </g>
+
+  <!-- Front Layer: Dark Glass Composition Card -->
+  <g transform="rotate(4 92 94)" filter="url(#softShadow)">
+    <rect x="46" y="50" width="90" height="84" rx="16" fill="url(#glassCard)" stroke="#38BDF8" stroke-opacity="0.48" stroke-width="1.4" />
+    <!-- Timeline tick strip along bottom of glass card -->
+    <rect x="56" y="118" width="70" height="6" rx="3" fill="#FFFFFF" fill-opacity="0.08" />
+    <rect x="56" y="118" width="42" height="6" rx="3" fill="url(#accentCyan)" fill-opacity="0.85" />
+    <circle cx="98" cy="121" r="4" fill="#FFFFFF" stroke="#38BDF8" stroke-width="1.5" />
+  </g>
+
+  <!-- Geometric Film Cutout / Remotion Play Emblem -->
+  <g filter="url(#softShadow)">
+    <!-- Cyan back shard -->
+    <path d="M 73 72 L 106 90 L 73 108 Z" transform="translate(-4, 2)" fill="url(#accentCyan)" fill-opacity="0.72" />
+    <!-- Vermilion-amber primary play cutout -->
+    <path d="M 75 69 C 75 66.8 77.4 65.5 79.3 66.6 L 112.5 86.6 C 114.3 87.7 114.3 90.3 112.5 91.4 L 79.3 111.4 C 77.4 112.5 75 111.2 75 109 Z" fill="url(#playGrad)" />
+    <!-- Crisp inner highlight edge -->
+    <path d="M 79 71.5 L 107 89 L 79 106.5 Z" stroke="#FFFBEB" stroke-opacity="0.32" stroke-width="1" />
+  </g>
+
+  <!-- 4-Point AI Spark Accent -->
+  <path d="M 134 38 C 134.8 45.2 137.8 48.2 145 49 C 137.8 49.8 134.8 52.8 134 60 C 133.2 52.8 130.2 49.8 123 49 C 130.2 48.2 133.2 45.2 134 38 Z" fill="#38BDF8" />
+  <circle cx="147" cy="36" r="2.2" fill="#F59E0B" />
+</svg>

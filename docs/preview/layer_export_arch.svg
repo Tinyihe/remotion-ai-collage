@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 350" width="1200" height="350" fill="none">
+  <defs>
+    <pattern id="lyGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#ffffff" fill-opacity="0.08" />
+    </pattern>
+    <linearGradient id="lyFlow1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#E04844" stop-opacity="0.95" />
+    </linearGradient>
+    <linearGradient id="lyFlow2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E04844" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0.95" />
+    </linearGradient>
+    <filter id="lyOrb" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feMerge><feMergeNode in="blur" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+
+    <path id="lIn0" d="M 340 84 C 392 84, 392 175, 444 175" />
+    <path id="lIn1" d="M 340 130 C 390 130, 395 175, 444 175" />
+    <path id="lIn2" d="M 340 175 L 444 175" />
+    <path id="lIn3" d="M 340 220 C 390 220, 395 175, 444 175" />
+    <path id="lIn4" d="M 340 266 C 392 266, 392 175, 444 175" />
+
+    <path id="lOut1" d="M 736 160 C 792 160, 792 102, 846 102" />
+    <path id="lOut2" d="M 736 175 L 846 175" />
+    <path id="lOut3" d="M 736 190 C 792 190, 792 248, 846 248" />
+  </defs>
+
+  <style>
+    .f-sans { font-family: "PingFang SC", "Noto Sans SC", "Inter", -apple-system, sans-serif; }
+    .f-mono { font-family: "SF Mono", "JetBrains Mono", Menlo, monospace; }
+    .flow { stroke-dasharray: 8 7; animation: lyDash 1.4s linear infinite; }
+    @keyframes lyDash { from { stroke-dashoffset: 30; } to { stroke-dashoffset: 0; } }
+  </style>
+
+  <rect width="1200" height="350" rx="14" fill="#0D1017" />
+  <rect width="1200" height="350" rx="14" fill="url(#lyGrid)" />
+  <rect x="0.75" y="0.75" width="1198.5" height="348.5" rx="13.5" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1.5" />
+
+  <text x="34" y="34" class="f-mono" font-size="11" font-weight="700" fill="#7DD3FC" letter-spacing="1.4">6-LAYER STACK · 标准拼贴分层模型</text>
+  <text x="590" y="34" text-anchor="middle" class="f-mono" font-size="11" font-weight="700" fill="#FCA5A5" letter-spacing="1.4">ISOLATION GATE · 图层隔离引擎</text>
+  <text x="1166" y="34" text-anchor="end" class="f-mono" font-size="11" font-weight="700" fill="#FCD34D" letter-spacing="1.4">NLE DELIVERY · 剪映 / AE / PR 合成</text>
+
+  <!-- Flowing Connectors -->
+  <use href="#lIn0" stroke="#38BDF8" stroke-opacity="0.16" stroke-width="3.5" />
+  <use href="#lIn1" stroke="#38BDF8" stroke-opacity="0.16" stroke-width="3.5" />
+  <use href="#lIn2" stroke="#38BDF8" stroke-opacity="0.16" stroke-width="3.5" />
+  <use href="#lIn3" stroke="#38BDF8" stroke-opacity="0.16" stroke-width="3.5" />
+  <use href="#lIn4" stroke="#38BDF8" stroke-opacity="0.16" stroke-width="3.5" />
+  <use href="#lIn0" stroke="url(#lyFlow1)" stroke-width="1.8" class="flow" />
+  <use href="#lIn1" stroke="url(#lyFlow1)" stroke-width="1.8" class="flow" />
+  <use href="#lIn2" stroke="url(#lyFlow1)" stroke-width="1.8" class="flow" />
+  <use href="#lIn3" stroke="url(#lyFlow1)" stroke-width="1.8" class="flow" />
+  <use href="#lIn4" stroke="url(#lyFlow1)" stroke-width="1.8" class="flow" />
+
+  <use href="#lOut1" stroke="#F59E0B" stroke-opacity="0.18" stroke-width="4" />
+  <use href="#lOut2" stroke="#F59E0B" stroke-opacity="0.18" stroke-width="4" />
+  <use href="#lOut3" stroke="#F59E0B" stroke-opacity="0.18" stroke-width="4" />
+  <use href="#lOut1" stroke="url(#lyFlow2)" stroke-width="2" class="flow" />
+  <use href="#lOut2" stroke="url(#lyFlow2)" stroke-width="2" class="flow" />
+  <use href="#lOut3" stroke="url(#lyFlow2)" stroke-width="2" class="flow" />
+
+  <!-- Orbs -->
+  <circle r="3.2" fill="#38BDF8" filter="url(#lyOrb)"><animateMotion dur="1.6s" repeatCount="indefinite" begin="0s"><mpath href="#lIn0" /></animateMotion></circle>
+  <circle r="3.2" fill="#38BDF8" filter="url(#lyOrb)"><animateMotion dur="1.5s" repeatCount="indefinite" begin="0.4s"><mpath href="#lIn1" /></animateMotion></circle>
+  <circle r="3.2" fill="#38BDF8" filter="url(#lyOrb)"><animateMotion dur="1.3s" repeatCount="indefinite" begin="0.8s"><mpath href="#lIn2" /></animateMotion></circle>
+  <circle r="3.2" fill="#38BDF8" filter="url(#lyOrb)"><animateMotion dur="1.5s" repeatCount="indefinite" begin="1.1s"><mpath href="#lIn3" /></animateMotion></circle>
+  <circle r="3.2" fill="#38BDF8" filter="url(#lyOrb)"><animateMotion dur="1.6s" repeatCount="indefinite" begin="1.4s"><mpath href="#lIn4" /></animateMotion></circle>
+
+  <circle r="3.8" fill="#F59E0B" filter="url(#lyOrb)"><animateMotion dur="1.5s" repeatCount="indefinite" begin="0.1s"><mpath href="#lOut1" /></animateMotion></circle>
+  <circle r="3.8" fill="#F59E0B" filter="url(#lyOrb)"><animateMotion dur="1.3s" repeatCount="indefinite" begin="0.6s"><mpath href="#lOut2" /></animateMotion></circle>
+  <circle r="3.8" fill="#F59E0B" filter="url(#lyOrb)"><animateMotion dur="1.5s" repeatCount="indefinite" begin="1.1s"><mpath href="#lOut3" /></animateMotion></circle>
+
+  <!-- Left: 6 Stacked Layers -->
+  <g transform="translate(34, 64)">
+    <rect width="306" height="38" rx="7" fill="#171E2E" stroke="#38BDF8" stroke-opacity="0.5" />
+    <text x="14" y="24" class="f-sans" font-size="12.5" font-weight="700" fill="#F4F0E8">L5 · 描边大字 &amp; 印章 <tspan class="f-mono" font-size="10.5" fill="#7DD3FC">(留底 140px 字幕区)</tspan></text>
+  </g>
+  <g transform="translate(34, 110)">
+    <rect width="306" height="38" rx="7" fill="#161C2A" stroke="#38BDF8" stroke-opacity="0.45" />
+    <text x="14" y="24" class="f-sans" font-size="12.5" font-weight="700" fill="#F4F0E8">L4 · 矢量导轨 &amp; 竖琴曲线 <tspan class="f-mono" font-size="10.5" fill="#7DD3FC">(harp_lines / pins)</tspan></text>
+  </g>
+  <g transform="translate(34, 156)">
+    <rect width="306" height="38" rx="7" fill="#161C2A" stroke="#38BDF8" stroke-opacity="0.45" />
+    <text x="14" y="24" class="f-sans" font-size="12.5" font-weight="700" fill="#F4F0E8">L3 · 近景手撕贴纸 &amp; 齐边人物 <tspan class="f-mono" font-size="10.5" fill="#7DD3FC">(对角打散)</tspan></text>
+  </g>
+  <g transform="translate(34, 202)">
+    <rect width="306" height="38" rx="7" fill="#161C2A" stroke="#38BDF8" stroke-opacity="0.45" />
+    <text x="14" y="24" class="f-sans" font-size="12.5" font-weight="700" fill="#F4F0E8">L2 · 中景主体 &amp; 实拍大屏 <tspan class="f-mono" font-size="10.5" fill="#7DD3FC">(hero / phone)</tspan></text>
+  </g>
+  <g transform="translate(34, 248)">
+    <rect width="306" height="38" rx="7" fill="#141822" stroke="#38BDF8" stroke-opacity="0.4" />
+    <text x="14" y="24" class="f-sans" font-size="12.5" font-weight="700" fill="#F4F0E8">L0-L1 · 暖米白纸底 &amp; 远景建筑 <tspan class="f-mono" font-size="10.5" fill="#94A3B8">(paper_bg)</tspan></text>
+  </g>
+
+  <!-- Center: Isolation Gate -->
+  <g transform="translate(444, 92)">
+    <rect width="292" height="166" rx="12" fill="#181A26" stroke="#E04844" stroke-opacity="0.7" stroke-width="1.6" />
+    <rect x="18" y="16" width="134" height="20" rx="4" fill="#C82825" fill-opacity="0.22" stroke="#E04844" stroke-opacity="0.6" />
+    <text x="85" y="30" text-anchor="middle" class="f-mono" font-size="10" font-weight="700" fill="#FCA5A5">LAYER ISOLATION CLI</text>
+    <text x="18" y="60" class="f-sans" font-size="17" font-weight="900" fill="#FAF6EE">导出图层 · 分轨隔离开关</text>
+    <text x="18" y="84" class="f-mono" font-size="10.5" fill="#CBD5E1">bash scripts/export_S04_layers.sh v1</text>
+    <rect x="18" y="104" width="256" height="42" rx="6" fill="#222734" stroke="#ffffff" stroke-opacity="0.1" />
+    <text x="146" y="122" text-anchor="middle" class="f-sans" font-size="11" font-weight="600" fill="#F4F0E8">全片 25 镜独立 Schema 枚举隔离</text>
+    <text x="146" y="138" text-anchor="middle" class="f-mono" font-size="9.5" fill="#FCA5A5">禁 Chrome 158 · 强制 chrome-headless-shell</text>
+  </g>
+
+  <!-- Right: Commercial Outputs -->
+  <g transform="translate(846, 66)">
+    <rect width="320" height="66" rx="9" fill="#161A23" stroke="#F59E0B" stroke-opacity="0.5" />
+    <rect x="316" y="10" width="4" height="46" rx="2" fill="#F59E0B" />
+    <text x="16" y="27" class="f-sans" font-size="14" font-weight="800" fill="#FAF6EE">不透明底轨 · ProRes 422 HQ</text>
+    <text x="16" y="49" class="f-mono" font-size="10.5" fill="#FCD34D">paper_bg.mov · 小体积高画质铺底</text>
+  </g>
+  <g transform="translate(846, 142)">
+    <rect width="320" height="66" rx="9" fill="#161A23" stroke="#F59E0B" stroke-opacity="0.65" stroke-width="1.4" />
+    <rect x="316" y="10" width="4" height="46" rx="2" fill="#F59E0B" />
+    <text x="16" y="27" class="f-sans" font-size="14" font-weight="800" fill="#FAF6EE">真透明前景轨 · ProRes 4444 Alpha</text>
+    <text x="16" y="49" class="f-mono" font-size="10.5" fill="#FCD34D">yuva444p10le · 直拖剪映/AE/PR 调速</text>
+  </g>
+  <g transform="translate(846, 218)">
+    <rect width="320" height="66" rx="9" fill="#161A23" stroke="#F59E0B" stroke-opacity="0.5" />
+    <rect x="316" y="10" width="4" height="46" rx="2" fill="#F59E0B" />
+    <text x="16" y="27" class="f-sans" font-size="14" font-weight="800" fill="#FAF6EE">整片成片直出 · H.264 25fps</text>
+    <text x="16" y="49" class="f-mono" font-size="10.5" fill="#FCD34D">npm run build → 1920×1080 CRF 18</text>
+  </g>
+
+  <text x="600" y="325" text-anchor="middle" class="f-mono" font-size="11" fill="#94A3B8">Strict Version Increment (v1 → v2 → vN) · Zero Overwrite · Frame-Accurate NLE Roundtrip</text>
+</svg>

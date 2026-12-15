@@ -1,0 +1,46 @@
+{
+  "name": "gaotie-landmark-era",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "postinstall": "node scripts/patch-remotion-studio-headers.mjs",
+    "typecheck": "tsc --noEmit",
+    "studio": "remotion studio",
+    "export:S01-layers": "bash scripts/export_S01_layers.sh",
+    "export:S02-03-layers": "bash scripts/export_S02-03_layers.sh",
+    "export:S04-layers": "bash scripts/export_S04_layers.sh",
+    "export:S05-layers": "bash scripts/export_S05_layers.sh",
+    "export:S06-layers": "bash scripts/export_S06_layers.sh",
+    "export:S07-layers": "bash scripts/export_S07_layers.sh",
+    "export:S08-layers": "bash scripts/export_S08_layers.sh",
+    "export:S09-layers": "bash scripts/export_S09_layers.sh",
+    "export:S10-layers": "bash scripts/export_S10_layers.sh",
+    "export:S11-layers": "bash scripts/export_S11_layers.sh",
+    "export:S12-13-layers": "bash scripts/export_S12-13_layers.sh",
+    "export:S15-layers": "bash scripts/export_S15_layers.sh",
+    "export:S16-layers": "bash scripts/export_S16_layers.sh",
+    "export:S17-layers": "bash scripts/export_S17_layers.sh",
+    "export:S18-layers": "bash scripts/export_S18_layers.sh",
+    "export:S22-layers": "bash scripts/export_S22_layers.sh",
+    "export:S23-layers": "bash scripts/export_S23_layers.sh",
+    "export:S24-layers": "bash scripts/export_S24_layers.sh",
+    "export:S26-layers": "bash scripts/export_S26_layers.sh",
+    "export:S27-layers": "bash scripts/export_S27_layers.sh",
+    "export:S28-29-layers": "bash scripts/export_S28-29_layers.sh",
+    "build": "remotion render src/index.ts Main out/成片.mp4 --codec=h264 --crf=18"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.548",
+    "@remotion/media-utils": "4.0.548",
+    "@remotion/motion-blur": "4.0.548",
+    "@remotion/paths": "4.0.548",
+    "@remotion/transitions": "4.0.548",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "4.0.548"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "typescript": "^5.7.3"
+  }
+}

@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 350" width="1200" height="350" fill="none">
+  <defs>
+    <pattern id="jmGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#ffffff" fill-opacity="0.08" />
+    </pattern>
+    <linearGradient id="jmFlow1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E04844" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.95" />
+    </linearGradient>
+    <linearGradient id="jmFlow2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0.95" />
+    </linearGradient>
+    <linearGradient id="jmFlow3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0.95" />
+    </linearGradient>
+    <filter id="jmOrb" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feMerge><feMergeNode in="blur" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+
+    <path id="j1a" d="M 276 175 C 316 175, 314 115, 346 115" />
+    <path id="j1b" d="M 276 175 C 316 175, 314 235, 346 235" />
+    <path id="j2a" d="M 596 115 C 632 115, 632 115, 668 115" />
+    <path id="j2b" d="M 596 235 C 632 235, 632 235, 668 235" />
+    <path id="j3a" d="M 918 115 C 950 115, 950 175, 984 175" />
+    <path id="j3b" d="M 918 235 C 950 235, 950 175, 984 175" />
+  </defs>
+
+  <style>
+    .f-sans { font-family: "PingFang SC", "Noto Sans SC", "Inter", -apple-system, sans-serif; }
+    .f-mono { font-family: "SF Mono", "JetBrains Mono", Menlo, monospace; }
+    .flow { stroke-dasharray: 8 7; animation: jDash 1.4s linear infinite; }
+    @keyframes jDash { from { stroke-dashoffset: 30; } to { stroke-dashoffset: 0; } }
+  </style>
+
+  <rect width="1200" height="350" rx="14" fill="#0D1017" />
+  <rect width="1200" height="350" rx="14" fill="url(#jmGrid)" />
+  <rect x="0.75" y="0.75" width="1198.5" height="348.5" rx="13.5" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1.5" />
+
+  <text x="32" y="34" class="f-mono" font-size="11" font-weight="700" fill="#FCA5A5" letter-spacing="1.4">STEP 01 · 美学红线约束</text>
+  <text x="346" y="34" class="f-mono" font-size="11" font-weight="700" fill="#7DD3FC" letter-spacing="1.4">STEP 02 · 双通道 CLI / MCP 出图</text>
+  <text x="668" y="34" class="f-mono" font-size="11" font-weight="700" fill="#6EE7B7" letter-spacing="1.4">STEP 03 · 本机算法二次精修</text>
+  <text x="1168" y="34" text-anchor="end" class="f-mono" font-size="11" font-weight="700" fill="#FCD34D" letter-spacing="1.4">STEP 04 · 工程资产直连</text>
+
+  <!-- Flowing Connectors -->
+  <use href="#j1a" stroke="#38BDF8" stroke-opacity="0.18" stroke-width="4" />
+  <use href="#j1b" stroke="#38BDF8" stroke-opacity="0.18" stroke-width="4" />
+  <use href="#j1a" stroke="url(#jmFlow1)" stroke-width="2" class="flow" />
+  <use href="#j1b" stroke="url(#jmFlow1)" stroke-width="2" class="flow" />
+
+  <use href="#j2a" stroke="#34D399" stroke-opacity="0.18" stroke-width="4" />
+  <use href="#j2b" stroke="#34D399" stroke-opacity="0.18" stroke-width="4" />
+  <use href="#j2a" stroke="url(#jmFlow2)" stroke-width="2" class="flow" />
+  <use href="#j2b" stroke="url(#jmFlow2)" stroke-width="2" class="flow" />
+
+  <use href="#j3a" stroke="#F59E0B" stroke-opacity="0.18" stroke-width="4" />
+  <use href="#j3b" stroke="#F59E0B" stroke-opacity="0.18" stroke-width="4" />
+  <use href="#j3a" stroke="url(#jmFlow3)" stroke-width="2" class="flow" />
+  <use href="#j3b" stroke="url(#jmFlow3)" stroke-width="2" class="flow" />
+
+  <!-- Orbs -->
+  <circle r="3.5" fill="#38BDF8" filter="url(#jmOrb)"><animateMotion dur="1.5s" repeatCount="indefinite"><mpath href="#j1a" /></animateMotion></circle>
+  <circle r="3.5" fill="#38BDF8" filter="url(#jmOrb)"><animateMotion dur="1.5s" repeatCount="indefinite" begin="0.7s"><mpath href="#j1b" /></animateMotion></circle>
+  <circle r="3.5" fill="#34D399" filter="url(#jmOrb)"><animateMotion dur="1.4s" repeatCount="indefinite" begin="0.2s"><mpath href="#j2a" /></animateMotion></circle>
+  <circle r="3.5" fill="#34D399" filter="url(#jmOrb)"><animateMotion dur="1.4s" repeatCount="indefinite" begin="0.9s"><mpath href="#j2b" /></animateMotion></circle>
+  <circle r="3.5" fill="#F59E0B" filter="url(#jmOrb)"><animateMotion dur="1.5s" repeatCount="indefinite" begin="0.4s"><mpath href="#j3a" /></animateMotion></circle>
+  <circle r="3.5" fill="#F59E0B" filter="url(#jmOrb)"><animateMotion dur="1.5s" repeatCount="indefinite" begin="1.1s"><mpath href="#j3b" /></animateMotion></circle>
+
+  <!-- Step 1 -->
+  <g transform="translate(32, 110)">
+    <rect width="244" height="130" rx="10" fill="#171A24" stroke="#E04844" stroke-opacity="0.65" stroke-width="1.4" />
+    <rect x="0" y="16" width="4" height="98" rx="2" fill="#E04844" />
+    <text x="18" y="34" class="f-sans" font-size="15" font-weight="800" fill="#FAF6EE">Antigravity 提示词引擎</text>
+    <text x="18" y="58" class="f-sans" font-size="11.5" fill="#FCA5A5">严禁半调颗粒 / 噪点 / 脏斑点</text>
+    <text x="18" y="78" class="f-sans" font-size="11.5" fill="#CBD5E1">保留固有色 + 低饱和微做旧</text>
+    <text x="18" y="102" class="f-mono" font-size="10.5" fill="#94A3B8">透明底直出 | 纯白底 #FFFFFF</text>
+  </g>
+
+  <!-- Step 2 -->
+  <g transform="translate(346, 68)">
+    <rect width="250" height="94" rx="10" fill="#151A24" stroke="#38BDF8" stroke-opacity="0.5" stroke-width="1.2" />
+    <text x="16" y="28" class="f-sans" font-size="14.5" font-weight="800" fill="#F4F0E8">即梦 dreamina-canvas CLI</text>
+    <text x="16" y="50" class="f-mono" font-size="10" fill="#7DD3FC">node create image --model seedream_5.5</text>
+    <text x="16" y="72" class="f-sans" font-size="11.5" fill="#94A3B8">透明底直出 · wait → download</text>
+  </g>
+  <g transform="translate(346, 188)">
+    <rect width="250" height="94" rx="10" fill="#151A24" stroke="#38BDF8" stroke-opacity="0.5" stroke-width="1.2" />
+    <text x="16" y="28" class="f-sans" font-size="14.5" font-weight="800" fill="#F4F0E8">gpt-bridge MCP 视觉协同</text>
+    <text x="16" y="50" class="f-mono" font-size="10.5" fill="#7DD3FC">assign_task_to_gpt (双层/人物/贴纸)</text>
+    <text x="16" y="72" class="f-sans" font-size="11.5" fill="#94A3B8">单次打包指令直落，免自动读图验图</text>
+  </g>
+
+  <!-- Step 3 -->
+  <g transform="translate(668, 68)">
+    <rect width="250" height="94" rx="10" fill="#151C22" stroke="#34D399" stroke-opacity="0.5" stroke-width="1.2" />
+    <text x="16" y="28" class="f-sans" font-size="14.5" font-weight="800" fill="#F4F0E8">手撕纸边修饰与轻修</text>
+    <text x="16" y="50" class="f-mono" font-size="10.5" fill="#6EE7B7">node scripts/make_torn_stickers.mjs</text>
+    <text x="16" y="72" class="f-sans" font-size="11.5" fill="#94A3B8">沿透明底轮廓生成 #FAF6EE 暖白毛边</text>
+  </g>
+  <g transform="translate(668, 188)">
+    <rect width="250" height="94" rx="10" fill="#151C22" stroke="#34D399" stroke-opacity="0.5" stroke-width="1.2" />
+    <text x="16" y="28" class="f-sans" font-size="14.5" font-weight="800" fill="#F4F0E8">AI / 实拍视频防闪烁转码</text>
+    <text x="16" y="50" class="f-mono" font-size="10" fill="#6EE7B7">ffmpeg -pix_fmt yuv420p -g 1 -bf 0</text>
+    <text x="16" y="72" class="f-sans" font-size="11.5" fill="#94A3B8">消除 HEVC / VFR 寻帧丢帧与闪白</text>
+  </g>
+
+  <!-- Step 4 -->
+  <g transform="translate(984, 110)">
+    <rect width="184" height="130" rx="10" fill="#191922" stroke="#F59E0B" stroke-opacity="0.6" stroke-width="1.4" />
+    <rect x="180" y="16" width="4" height="98" rx="2" fill="#F59E0B" />
+    <text x="16" y="34" class="f-sans" font-size="15" font-weight="800" fill="#FAF6EE">Remotion 资产库</text>
+    <text x="16" y="58" class="f-mono" font-size="10.5" fill="#FCD34D">v2_jimeng/ (178图)</text>
+    <text x="16" y="78" class="f-mono" font-size="10.5" fill="#FCD34D">v2_gpt_stickers/</text>
+    <text x="16" y="104" class="f-sans" font-size="11.5" fill="#CBD5E1">免手动搬运 · 即插即播</text>
+  </g>
+</svg>

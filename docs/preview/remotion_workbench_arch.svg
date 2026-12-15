@@ -1,0 +1,229 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 460" width="1200" height="460" fill="none">
+  <defs>
+    <pattern id="wbGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#ffffff" fill-opacity="0.08" />
+    </pattern>
+
+    <radialGradient id="wbGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0.18" />
+      <stop offset="60%" stop-color="#38BDF8" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#0D1017" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="gLeft" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0.95" />
+    </linearGradient>
+
+    <linearGradient id="gRight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0.9" />
+    </linearGradient>
+
+    <filter id="wbOrb" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="3.2" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <!-- Left column (x=36..336) -> Center column (x=444..756) -->
+    <path id="wbL1" d="M 336 105 C 390 105, 392 105, 444 105" />
+    <path id="wbL2" d="M 336 210 C 390 210, 392 210, 444 210" />
+    <path id="wbL3" d="M 336 315 C 390 315, 392 315, 444 315" />
+    <!-- Cross-links into center engine -->
+    <path id="wbCross1" d="M 336 105 C 395 105, 390 210, 444 210" />
+    <path id="wbCross2" d="M 336 315 C 395 315, 390 210, 444 210" />
+
+    <!-- Center column (x=444..756) -> Right column (x=864..1164) -->
+    <path id="wbR1" d="M 756 105 C 810 105, 812 105, 864 105" />
+    <path id="wbR2" d="M 756 210 C 810 210, 812 210, 864 210" />
+    <path id="wbR3" d="M 756 315 C 810 315, 812 315, 864 315" />
+    <!-- Cross-links out to deliverables -->
+    <path id="wbCross3" d="M 756 210 C 810 210, 812 105, 864 105" />
+    <path id="wbCross4" d="M 756 210 C 810 210, 812 315, 864 315" />
+
+    <!-- Bidirectional live save-back loop (Right -> Left) -->
+    <path id="wbLoop" d="M 1014 358 C 1014 422, 186 422, 186 358" />
+  </defs>
+
+  <style>
+    .f-sans {
+      font-family: "PingFang SC", "Noto Sans SC", "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+    .f-mono {
+      font-family: "SF Mono", "JetBrains Mono", Menlo, monospace;
+    }
+    .wb-flow {
+      stroke-dasharray: 8 7;
+      animation: wbDash 1.4s linear infinite;
+    }
+    .wb-flow-slow {
+      stroke-dasharray: 6 6;
+      animation: wbDash 2.0s linear infinite;
+    }
+    @keyframes wbDash {
+      from { stroke-dashoffset: 30; }
+      to { stroke-dashoffset: 0; }
+    }
+  </style>
+
+  <!-- Canvas Background -->
+  <rect width="1200" height="460" rx="14" fill="#0D1017" />
+  <rect width="1200" height="460" rx="14" fill="url(#wbGrid)" />
+  <rect x="0.75" y="0.75" width="1198.5" height="458.5" rx="13.5" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1.5" />
+
+  <ellipse cx="600" cy="210" rx="340" ry="185" fill="url(#wbGlow)" />
+
+  <!-- Column Headers -->
+  <text x="36" y="34" class="f-mono" font-size="11" font-weight="700" fill="#38BDF8" letter-spacing="1.5">UI CONTROL · 导演可视化面板</text>
+  <text x="600" y="34" text-anchor="middle" class="f-mono" font-size="11" font-weight="700" fill="#C4B5FD" letter-spacing="1.5">CORE ENGINE · REMOTION 实时引擎</text>
+  <text x="1164" y="34" text-anchor="end" class="f-mono" font-size="11" font-weight="700" fill="#F59E0B" letter-spacing="1.5">PERSIST &amp; EXPORT · 回写与分轨交付</text>
+
+  <!-- ==================== FLOWING CONNECTORS ==================== -->
+  <!-- Left -> Center -->
+  <use href="#wbL1" stroke="#38BDF8" stroke-opacity="0.16" stroke-width="4" />
+  <use href="#wbL2" stroke="#38BDF8" stroke-opacity="0.16" stroke-width="4" />
+  <use href="#wbL3" stroke="#38BDF8" stroke-opacity="0.16" stroke-width="4" />
+  <use href="#wbCross1" stroke="#A78BFA" stroke-opacity="0.14" stroke-width="3" />
+  <use href="#wbCross2" stroke="#A78BFA" stroke-opacity="0.14" stroke-width="3" />
+
+  <use href="#wbL1" stroke="url(#gLeft)" stroke-width="2" class="wb-flow" />
+  <use href="#wbL2" stroke="url(#gLeft)" stroke-width="2" class="wb-flow" />
+  <use href="#wbL3" stroke="url(#gLeft)" stroke-width="2" class="wb-flow" />
+  <use href="#wbCross1" stroke="url(#gLeft)" stroke-width="1.5" class="wb-flow-slow" />
+  <use href="#wbCross2" stroke="url(#gLeft)" stroke-width="1.5" class="wb-flow-slow" />
+
+  <!-- Center -> Right -->
+  <use href="#wbR1" stroke="#F59E0B" stroke-opacity="0.16" stroke-width="4" />
+  <use href="#wbR2" stroke="#F59E0B" stroke-opacity="0.16" stroke-width="4" />
+  <use href="#wbR3" stroke="#F59E0B" stroke-opacity="0.16" stroke-width="4" />
+  <use href="#wbCross3" stroke="#F59E0B" stroke-opacity="0.14" stroke-width="3" />
+  <use href="#wbCross4" stroke="#F59E0B" stroke-opacity="0.14" stroke-width="3" />
+
+  <use href="#wbR1" stroke="url(#gRight)" stroke-width="2" class="wb-flow" />
+  <use href="#wbR2" stroke="url(#gRight)" stroke-width="2" class="wb-flow" />
+  <use href="#wbR3" stroke="url(#gRight)" stroke-width="2" class="wb-flow" />
+  <use href="#wbCross3" stroke="url(#gRight)" stroke-width="1.5" class="wb-flow-slow" />
+  <use href="#wbCross4" stroke="url(#gRight)" stroke-width="1.5" class="wb-flow-slow" />
+
+  <!-- Bottom Return Feedback Arc -->
+  <use href="#wbLoop" stroke="#E04844" stroke-opacity="0.22" stroke-width="4" />
+  <use href="#wbLoop" stroke="#F26B68" stroke-width="2" class="wb-flow-slow" />
+
+  <!-- Animated Orbs (SMIL) -->
+  <circle r="3.8" fill="#38BDF8" filter="url(#wbOrb)">
+    <animateMotion dur="1.7s" repeatCount="indefinite" begin="0s"><mpath href="#wbL1" /></animateMotion>
+  </circle>
+  <circle r="3.8" fill="#38BDF8" filter="url(#wbOrb)">
+    <animateMotion dur="1.5s" repeatCount="indefinite" begin="0.4s"><mpath href="#wbL2" /></animateMotion>
+  </circle>
+  <circle r="3.8" fill="#38BDF8" filter="url(#wbOrb)">
+    <animateMotion dur="1.8s" repeatCount="indefinite" begin="0.9s"><mpath href="#wbL3" /></animateMotion>
+  </circle>
+  <circle r="3.2" fill="#C4B5FD" filter="url(#wbOrb)">
+    <animateMotion dur="2.1s" repeatCount="indefinite" begin="0.2s"><mpath href="#wbCross1" /></animateMotion>
+  </circle>
+  <circle r="3.2" fill="#C4B5FD" filter="url(#wbOrb)">
+    <animateMotion dur="2.1s" repeatCount="indefinite" begin="1.1s"><mpath href="#wbCross2" /></animateMotion>
+  </circle>
+
+  <circle r="3.8" fill="#F59E0B" filter="url(#wbOrb)">
+    <animateMotion dur="1.6s" repeatCount="indefinite" begin="0.1s"><mpath href="#wbR1" /></animateMotion>
+  </circle>
+  <circle r="3.8" fill="#F59E0B" filter="url(#wbOrb)">
+    <animateMotion dur="1.5s" repeatCount="indefinite" begin="0.6s"><mpath href="#wbR2" /></animateMotion>
+  </circle>
+  <circle r="3.8" fill="#F59E0B" filter="url(#wbOrb)">
+    <animateMotion dur="1.8s" repeatCount="indefinite" begin="1.0s"><mpath href="#wbR3" /></animateMotion>
+  </circle>
+  <circle r="3.2" fill="#FCD34D" filter="url(#wbOrb)">
+    <animateMotion dur="2.2s" repeatCount="indefinite" begin="0.3s"><mpath href="#wbCross3" /></animateMotion>
+  </circle>
+  <circle r="3.2" fill="#FCD34D" filter="url(#wbOrb)">
+    <animateMotion dur="2.2s" repeatCount="indefinite" begin="1.3s"><mpath href="#wbCross4" /></animateMotion>
+  </circle>
+
+  <circle r="4.5" fill="#F26B68" filter="url(#wbOrb)">
+    <animateMotion dur="3.4s" repeatCount="indefinite"><mpath href="#wbLoop" /></animateMotion>
+  </circle>
+
+  <!-- ==================== LEFT COLUMN: UI CONTROL ==================== -->
+  <g transform="translate(36, 62)">
+    <rect width="300" height="86" rx="10" fill="#151A24" stroke="#38BDF8" stroke-opacity="0.48" stroke-width="1.2" />
+    <rect x="0" y="14" width="4" height="58" rx="2" fill="#38BDF8" />
+    <text x="18" y="29" class="f-sans" font-size="15" font-weight="800" fill="#F4F0E8">中文 Zod 参数化面板</text>
+    <text x="18" y="51" class="f-mono" font-size="11" fill="#94A3B8">src/schemas/*.ts · 25 镜全覆盖</text>
+    <text x="18" y="70" class="f-sans" font-size="11.5" fill="#7DD3FC">实时调帧 · 位移/缩放 · 候选素材切换</text>
+  </g>
+
+  <g transform="translate(36, 167)">
+    <rect width="300" height="86" rx="10" fill="#151A24" stroke="#38BDF8" stroke-opacity="0.48" stroke-width="1.2" />
+    <rect x="0" y="14" width="4" height="58" rx="2" fill="#38BDF8" />
+    <text x="18" y="29" class="f-sans" font-size="15" font-weight="800" fill="#F4F0E8">Main 导演级全局总控</text>
+    <text x="18" y="51" class="f-mono" font-size="11" fill="#94A3B8">共享纸底 · 运镜强度 · 旁白/音效/BGM</text>
+    <text x="18" y="70" class="f-sans" font-size="11.5" fill="#7DD3FC">一键 A/B 试听与全局节奏实时对比</text>
+  </g>
+
+  <g transform="translate(36, 272)">
+    <rect width="300" height="86" rx="10" fill="#151A24" stroke="#38BDF8" stroke-opacity="0.48" stroke-width="1.2" />
+    <rect x="0" y="14" width="4" height="58" rx="2" fill="#38BDF8" />
+    <text x="18" y="29" class="f-sans" font-size="15" font-weight="800" fill="#F4F0E8">帧级多轨波形时间轴</text>
+    <text x="18" y="51" class="f-mono" font-size="11" fill="#94A3B8">vo_v2.mp3 + 拟音 Cue + 25 镜序列</text>
+    <text x="18" y="70" class="f-sans" font-size="11.5" fill="#7DD3FC">波形对齐重音词，倒推卡点精确到单帧</text>
+  </g>
+
+  <!-- ==================== CENTER COLUMN: CORE ENGINE ==================== -->
+  <g transform="translate(444, 62)">
+    <rect width="312" height="86" rx="10" fill="#181A28" stroke="#A78BFA" stroke-opacity="0.55" stroke-width="1.3" />
+    <text x="18" y="29" class="f-sans" font-size="15" font-weight="800" fill="#FAF6EE">零帧漂移时间线引擎</text>
+    <text x="18" y="51" class="f-mono" font-size="11" fill="#C4B5FD">buildTransitionTimeline + SceneDuration</text>
+    <text x="18" y="70" class="f-sans" font-size="11.5" fill="#CBD5E1">自动补偿转场重叠帧 · 单镜/总片零误差</text>
+  </g>
+
+  <g transform="translate(444, 167)">
+    <rect width="312" height="86" rx="10" fill="#181A28" stroke="#E04844" stroke-opacity="0.7" stroke-width="1.5" />
+    <text x="18" y="29" class="f-sans" font-size="15" font-weight="800" fill="#FAF6EE">6 层拼贴渲染与共享纸底</text>
+    <text x="18" y="51" class="f-mono" font-size="11" fill="#FCA5A5">SharedPaperContext + CameraRig</text>
+    <text x="18" y="70" class="f-sans" font-size="11.5" fill="#CBD5E1">纸底/远景/主体/撕纸/动效/大字独立驱动</text>
+  </g>
+
+  <g transform="translate(444, 272)">
+    <rect width="312" height="86" rx="10" fill="#181A28" stroke="#A78BFA" stroke-opacity="0.55" stroke-width="1.3" />
+    <text x="18" y="29" class="f-sans" font-size="15" font-weight="800" fill="#FAF6EE">20+ 有机纸质转场库</text>
+    <text x="18" y="51" class="f-mono" font-size="11" fill="#C4B5FD">paperWhip · tornCurtain · pageFlipV2</text>
+    <text x="18" y="70" class="f-sans" font-size="11.5" fill="#CBD5E1">替代生硬叠化与闪白 · 保持连续纸质感</text>
+  </g>
+
+  <!-- ==================== RIGHT COLUMN: PERSIST & EXPORT ==================== -->
+  <g transform="translate(864, 62)">
+    <rect width="300" height="86" rx="10" fill="#151A24" stroke="#F59E0B" stroke-opacity="0.48" stroke-width="1.2" />
+    <rect x="296" y="14" width="4" height="58" rx="2" fill="#F59E0B" />
+    <text x="18" y="29" class="f-sans" font-size="15" font-weight="800" fill="#F4F0E8">源码双向持久化回写</text>
+    <text x="18" y="51" class="f-mono" font-size="11" fill="#94A3B8">Save default props → src/Root.tsx</text>
+    <text x="18" y="70" class="f-sans" font-size="11.5" fill="#FCD34D">内联静态字面量 + 中文路径请求头补丁</text>
+  </g>
+
+  <g transform="translate(864, 167)">
+    <rect width="300" height="86" rx="10" fill="#151A24" stroke="#F59E0B" stroke-opacity="0.48" stroke-width="1.2" />
+    <rect x="296" y="14" width="4" height="58" rx="2" fill="#F59E0B" />
+    <text x="18" y="29" class="f-sans" font-size="15" font-weight="800" fill="#F4F0E8">透明通道一键分轨导出</text>
+    <text x="18" y="51" class="f-mono" font-size="11" fill="#94A3B8">导出图层 → ProRes 4444 yuva444p10le</text>
+    <text x="18" y="70" class="f-sans" font-size="11.5" fill="#FCD34D">剪映 / AE / PR 直接拆轨二次调速合成</text>
+  </g>
+
+  <g transform="translate(864, 272)">
+    <rect width="300" height="86" rx="10" fill="#151A24" stroke="#F59E0B" stroke-opacity="0.48" stroke-width="1.2" />
+    <rect x="296" y="14" width="4" height="58" rx="2" fill="#F59E0B" />
+    <text x="18" y="29" class="f-sans" font-size="15" font-weight="800" fill="#F4F0E8">零闪白成片工业级渲染</text>
+    <text x="18" y="51" class="f-mono" font-size="11" fill="#94A3B8">chrome-headless-shell · 25fps H.264</text>
+    <text x="18" y="70" class="f-sans" font-size="11.5" fill="#FCD34D">规避 GPU 并发丢帧，100% 稳定复现</text>
+  </g>
+
+  <!-- Bottom Return-Loop Pill -->
+  <g transform="translate(390, 405)">
+    <rect width="420" height="32" rx="16" fill="#1C1917" stroke="#E04844" stroke-opacity="0.65" stroke-width="1.2" />
+    <text x="210" y="20" text-anchor="middle" class="f-sans" font-size="12" font-weight="700" fill="#FCA5A5">Studio 实时精调 ⇄ Save default props 自动回写源码（告别盲盒重抽）</text>
+  </g>
+</svg>
